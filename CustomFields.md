@@ -1,5 +1,3 @@
-## Custom Fields
-
 TrelloExport supports the [Trello Custom Fields Power-Up](https://blog.trello.com/trello-custom-fields). 
 
 > The Custom Fields Power-Up allows you to create additional fields for this board that you and your team can set on cards. For example, you might want to add a date field that can be used to store when work was started on a particular card. You can toggle whether these fields should show up on the front of cards providing more glanceable information.
