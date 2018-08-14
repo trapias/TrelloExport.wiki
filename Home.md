@@ -1,6 +1,4 @@
-# TrelloExport Wiki
-
-Welcome to the TrelloExport wiki!
+## Welcome to the TrelloExport Wiki!
 
 This Wiki is a growing repository for a basic documentation about TrelloExport, a Chrome extension to export data from Trello to Excel, Markdown, HTML (with Twig templates) and OPML.
 
