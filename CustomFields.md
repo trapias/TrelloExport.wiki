@@ -12,6 +12,3 @@ That's because current implementation of TrelloExport loads custom fields before
 Loading custom fields for all selected boards is certainly possible, but will require to re-engineer the process and I cannot tell when it will be available.
 
 This said, if you're using the same Custom Fields in all of your boards, TrelloExport will export them nicely. If, on the other hand, you have different fields in the boards you wish to export, I'd recommend you to export boards separately.
-
-
-

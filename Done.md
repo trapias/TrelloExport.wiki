@@ -1,6 +1,5 @@
 ## Done: getting cards completion time
 
-
 TrelloExport “Done” calculation does not depend upon when a card is marked **done** on its **due date**, because there’s no info about this kind of data available trough Trello APIs (we have  the due date, but nothing to tell if a card is completed/Done). 
 
 A card is considered “done” by TrelloExport when it’s moved to a list which name contains the **Done lists name** option string: default is “Done”, but you can choose whatever you like) you set in the options dialog.
