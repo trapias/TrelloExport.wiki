@@ -4,7 +4,7 @@ TrelloExport supports the [Trello Custom Fields Power-Up](https://blog.trello.co
 
 If you check the 'Custom Fields' option, TrelloExport will add the custom fields available in current board to the Exported Columns dropdown, and then add such columns (and cards' data of course) to your Excel report, or to your HTML document.
 
-### Limits
+## Limits
 
 Please be aware that exporting Custom Fields has some limits: if you choose the 'Multiple Boards' type of export, you will not get all Custom Fields exported, but only **fields defined in current board**.
 
