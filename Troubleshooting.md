@@ -32,6 +32,9 @@ Sometimes - not often, but can happen - conflicts with other Chrome extensions m
 
 If you identify a conflict, please open an issue so that I can try to solve it, or at least tell other TrelloExport users to warn about it.
 
+Adblocker has been reported to block TrelloExport - see [Issue #53](https://github.com/trapias/TrelloExport/issues/53).
+
+
 ### 6. Open a new issue
 
 If you can't find a solution, [open a new issue](https://github.com/trapias/trelloExport/issues/new) providing the more precise information you can:
