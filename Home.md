@@ -9,3 +9,5 @@ Source code is available at [Github](https://github.com/trapias/trelloExport).
 ### Support TrelloExport
 
 If you feel TrelloExport is useful to you, please consider supporting it with a small [donation](https://trapias.github.io/donate/), or by sponsoring the development of a new feature you need ([contact me](https://trapias.github.io/contact/)).
+
+<a href="https://www.buymeacoffee.com/trapias" target="_blank"><img src="https://bmc-cdn.nyc3.digitaloceanspaces.com/BMC-button-images/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: auto !important;width: auto !important;" ></a>
