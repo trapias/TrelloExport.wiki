@@ -15,3 +15,7 @@ If you have tons of cards, you might get a "Response Timeout" error: _this is no
 I'm working to solve the issue, but don't expect a solution anytime soon: **if TrelloExport is not enough for you, please check out-of-browser solutions like [Bridge24](https://bridge24.com/trello/?afmc=1w)**.
 
 
+## Cannot load CSS/JS from raw.githubusercontent.com
+
+Files served at this endpoint do not get the proper content-type, e.g. CSSs are served as "text/plain" instead of "text/css".
+A pretty easy solution is to use Statically as described [in this article](https://blog.mergify.com/how-to-serve-static-files-from-github/).
